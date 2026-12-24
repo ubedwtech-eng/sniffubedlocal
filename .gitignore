@@ -2,3 +2,6 @@
 .claude/.skipper-*
 .skipper/*
 !.skipper/receipts/
+
+# anchor-memory — auto-saved session state, rewritten every session
+.anchor/
